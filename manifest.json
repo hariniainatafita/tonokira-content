@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "content_version": 2,
-  "updated_at": "2026-12-27T17:59:03Z",
+  "content_version": 3,
+  "updated_at": "2026-12-27T18:03:28Z",
   "folders": [],
   "songs": [
     {
@@ -24,6 +24,17 @@
       "lyrics_sha256": "abd2d9ca56003561e3174bc1a705359e657d5e0bc5b87a18c79a089afde3ff33",
       "inst_sha256": "44186e59fed8e2f2dd299f7742eb66e911a1ef3cf630a8057289a04052cbc9f0",
       "size_bytes": 13068024,
+      "folder_id": ""
+    },
+    {
+      "id": "hira_4edeae2355",
+      "title": "Mbola Tiany ianao!",
+      "artist": "Elatry ny Voromahery",
+      "lyrics_file": "songs\/hira_4edeae2355.txt",
+      "inst_file": "instrumentals\/hira_4edeae2355_inst.mp3",
+      "lyrics_sha256": "65f1525e6a225abaa90dc464a12d52cf9dfe6fb9df943246ac186a7da6843cf9",
+      "inst_sha256": "cdc95f1ae372eef6c9a6aec14850c500ac80e9e6c45ce3e743e1124f0c4bec87",
+      "size_bytes": 8961817,
       "folder_id": ""
     }
   ]
