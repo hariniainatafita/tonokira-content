@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "content_version": 10,
-  "updated_at": "2026-12-27T18:18:59Z",
+  "content_version": 11,
+  "updated_at": "2026-12-27T18:21:17Z",
   "folders": [],
   "songs": [
     {
@@ -90,6 +90,17 @@
       "lyrics_sha256": "4455dfa67d80d81913ebf01616f13b6e9414d56d1995506ab8a45bceefb7da45",
       "inst_sha256": "aa1b92c3b9981c8360f5eab7fa7f9a9a95503d23a96ad07ba92cf601d8010bf5",
       "size_bytes": 5208678,
+      "folder_id": ""
+    },
+    {
+      "id": "hira_5b307dc06b",
+      "title": "Tsa mipody koa!",
+      "artist": "Elatry ny voromahery",
+      "lyrics_file": "songs\/hira_5b307dc06b.txt",
+      "inst_file": "instrumentals\/hira_5b307dc06b_inst.mp3",
+      "lyrics_sha256": "dfa635e5d6bf24fa3f954bfa96e9184243ec972d2b7114810dfbff600f396132",
+      "inst_sha256": "899a21c0d90cef847add410ac8439d5e9d25f31284604b1b40b0534aebb0c359",
+      "size_bytes": 3641388,
       "folder_id": ""
     }
   ]
