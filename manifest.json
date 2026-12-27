@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "content_version": 13,
-  "updated_at": "2026-12-27T18:26:09Z",
+  "content_version": 14,
+  "updated_at": "2026-12-27T18:28:57Z",
   "folders": [],
   "songs": [
     {
@@ -123,6 +123,17 @@
       "lyrics_sha256": "34d83156995ee1f19ddc940a8b441f967f7bb67723888ac4d504645a584de03d",
       "inst_sha256": "44ff7ea19e450163f61d498ce8bb7c15a7f1735606259c52eb27da2ef8b72314",
       "size_bytes": 10263886,
+      "folder_id": ""
+    },
+    {
+      "id": "hira_3f1dabaf3d",
+      "title": "Fantatrao ve?",
+      "artist": "Elatry ny voromahery",
+      "lyrics_file": "songs\/hira_3f1dabaf3d.txt",
+      "inst_file": "instrumentals\/hira_3f1dabaf3d_inst.mp3",
+      "lyrics_sha256": "b2e5a041ad9f0eb908e2fdb4cf33bc1eb5f63110e69d1a695b4ae1437db71a10",
+      "inst_sha256": "c676f4de3d5ce72820ea0ffd349d9abebab476c3d855dfbc4ea4b98881dad0d7",
+      "size_bytes": 6270977,
       "folder_id": ""
     }
   ]
