@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "content_version": 9,
-  "updated_at": "2026-12-27T18:16:59Z",
+  "content_version": 10,
+  "updated_at": "2026-12-27T18:18:59Z",
   "folders": [],
   "songs": [
     {
@@ -79,6 +79,17 @@
       "lyrics_sha256": "fa7c0f12f687a9fcf1e8901778ef13724cb0f7105d221031844668c1fc6e9d6f",
       "inst_sha256": "d7c5d637de069c9689ee9f21e90777783ac565758f1c3d3acd76fc31dba92b85",
       "size_bytes": 17403821,
+      "folder_id": ""
+    },
+    {
+      "id": "hira_92ca4f80ab",
+      "title": "Tsara ny Midera!",
+      "artist": "Elatry ny voromahery",
+      "lyrics_file": "songs\/hira_92ca4f80ab.txt",
+      "inst_file": "instrumentals\/hira_92ca4f80ab_inst.mp3",
+      "lyrics_sha256": "4455dfa67d80d81913ebf01616f13b6e9414d56d1995506ab8a45bceefb7da45",
+      "inst_sha256": "aa1b92c3b9981c8360f5eab7fa7f9a9a95503d23a96ad07ba92cf601d8010bf5",
+      "size_bytes": 5208678,
       "folder_id": ""
     }
   ]
