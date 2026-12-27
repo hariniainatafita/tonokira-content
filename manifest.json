@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "content_version": 14,
-  "updated_at": "2026-12-27T18:28:57Z",
+  "content_version": 15,
+  "updated_at": "2026-12-27T18:31:35Z",
   "folders": [],
   "songs": [
     {
@@ -134,6 +134,17 @@
       "lyrics_sha256": "b2e5a041ad9f0eb908e2fdb4cf33bc1eb5f63110e69d1a695b4ae1437db71a10",
       "inst_sha256": "c676f4de3d5ce72820ea0ffd349d9abebab476c3d855dfbc4ea4b98881dad0d7",
       "size_bytes": 6270977,
+      "folder_id": ""
+    },
+    {
+      "id": "hira_e6e53c6fab",
+      "title": "Asa tsara no tanjona",
+      "artist": "Elatry ny voromahery",
+      "lyrics_file": "songs\/hira_e6e53c6fab.txt",
+      "inst_file": "instrumentals\/hira_e6e53c6fab_inst.mp3",
+      "lyrics_sha256": "9b841568da87abc0544ac7edd338ca181247783629f08f76c2b8520b6c0b9ba7",
+      "inst_sha256": "49dce49f7fe1811b0b042bf53d2687f8e754ba64d1a77b93634d606c1be56299",
+      "size_bytes": 7859909,
       "folder_id": ""
     }
   ]
