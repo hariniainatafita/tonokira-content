@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "content_version": 11,
-  "updated_at": "2026-12-27T18:21:17Z",
+  "content_version": 12,
+  "updated_at": "2026-12-27T18:22:53Z",
   "folders": [],
   "songs": [
     {
@@ -101,6 +101,17 @@
       "lyrics_sha256": "dfa635e5d6bf24fa3f954bfa96e9184243ec972d2b7114810dfbff600f396132",
       "inst_sha256": "899a21c0d90cef847add410ac8439d5e9d25f31284604b1b40b0534aebb0c359",
       "size_bytes": 3641388,
+      "folder_id": ""
+    },
+    {
+      "id": "hira_37fc11a1c5",
+      "title": "Ho mandrakizay!",
+      "artist": "Elatry ny voromahery",
+      "lyrics_file": "songs\/hira_37fc11a1c5.txt",
+      "inst_file": "instrumentals\/hira_37fc11a1c5_inst.mp3",
+      "lyrics_sha256": "bda5f5a72838eef1f5d8d15bf506b5c63d10da72fd0211539018144b9779542e",
+      "inst_sha256": "3cd50db2bdb6458367d84fa371477bcdc8ea7cd5b19d78e3d53e9fdaf1c9ff96",
+      "size_bytes": 6618628,
       "folder_id": ""
     }
   ]
