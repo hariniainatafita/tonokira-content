@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "content_version": 8,
-  "updated_at": "2026-12-27T18:15:01Z",
+  "content_version": 9,
+  "updated_at": "2026-12-27T18:16:59Z",
   "folders": [],
   "songs": [
     {
@@ -68,6 +68,17 @@
       "lyrics_sha256": "da3a0f6218c70b1e0b2f91916530e12785db5077496fabd5f9a1223bd5b787df",
       "inst_sha256": "9f38ad24ac93f5488189f3fa1297ae03de9fa1bec1d67e64be2a9cc68f8000c7",
       "size_bytes": 13355066,
+      "folder_id": ""
+    },
+    {
+      "id": "hira_46ec6d9918",
+      "title": "Fitia Lalimpaka",
+      "artist": "Elatry ny voromahery",
+      "lyrics_file": "songs\/hira_46ec6d9918.txt",
+      "inst_file": "instrumentals\/hira_46ec6d9918_inst.mp3",
+      "lyrics_sha256": "fa7c0f12f687a9fcf1e8901778ef13724cb0f7105d221031844668c1fc6e9d6f",
+      "inst_sha256": "d7c5d637de069c9689ee9f21e90777783ac565758f1c3d3acd76fc31dba92b85",
+      "size_bytes": 17403821,
       "folder_id": ""
     }
   ]
