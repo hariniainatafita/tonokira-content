@@ -1,7 +1,8 @@
 {
   "schema_version": 1,
-  "content_version": 1,
-  "updated_at": "2026-12-26T23:45:18Z",
+  "content_version": 2,
+  "updated_at": "2026-12-27T17:59:03Z",
+  "folders": [],
   "songs": [
     {
       "id": "hira_d373b5b352",
@@ -11,7 +12,19 @@
       "inst_file": "instrumentals\/hira_d373b5b352_inst.mp3",
       "lyrics_sha256": "d16a631392ba929a23e72c95d8f375a6acbe144d9c2103a206dd502882ea9df4",
       "inst_sha256": "9e6e7ab583a54372f3a789053b8097dc4aa80e0919fd26495a3fc96928bf4f73",
-      "size_bytes": 10880497
+      "size_bytes": 10880497,
+      "folder_id": ""
+    },
+    {
+      "id": "hira_06c83d8e29",
+      "title": "Fiadanana anie",
+      "artist": "Elatry ny Voromahery",
+      "lyrics_file": "songs\/hira_06c83d8e29.txt",
+      "inst_file": "instrumentals\/hira_06c83d8e29_inst.mp3",
+      "lyrics_sha256": "abd2d9ca56003561e3174bc1a705359e657d5e0bc5b87a18c79a089afde3ff33",
+      "inst_sha256": "44186e59fed8e2f2dd299f7742eb66e911a1ef3cf630a8057289a04052cbc9f0",
+      "size_bytes": 13068024,
+      "folder_id": ""
     }
   ]
 }
