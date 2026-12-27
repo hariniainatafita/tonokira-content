@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "content_version": 3,
-  "updated_at": "2026-12-27T18:03:28Z",
+  "content_version": 4,
+  "updated_at": "2026-12-27T18:05:18Z",
   "folders": [],
   "songs": [
     {
@@ -35,6 +35,17 @@
       "lyrics_sha256": "65f1525e6a225abaa90dc464a12d52cf9dfe6fb9df943246ac186a7da6843cf9",
       "inst_sha256": "cdc95f1ae372eef6c9a6aec14850c500ac80e9e6c45ce3e743e1124f0c4bec87",
       "size_bytes": 8961817,
+      "folder_id": ""
+    },
+    {
+      "id": "hira_bf4fb89980",
+      "title": "Ara-pilazantsara",
+      "artist": "Elatry ny voromahery",
+      "lyrics_file": "songs\/hira_bf4fb89980.txt",
+      "inst_file": "instrumentals\/hira_bf4fb89980_inst.mp3",
+      "lyrics_sha256": "86609b87d983158ec01514b81e91da45a3cfbca40c40df95834dad5968f34057",
+      "inst_sha256": "6fdafb536d49d4a9dc405fb62129c52131c69d6c2c20b43476eb512f45ab1802",
+      "size_bytes": 6057425,
       "folder_id": ""
     }
   ]
