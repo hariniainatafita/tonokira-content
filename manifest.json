@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "content_version": 7,
-  "updated_at": "2026-12-27T18:12:17Z",
+  "content_version": 8,
+  "updated_at": "2026-12-27T18:15:01Z",
   "folders": [],
   "songs": [
     {
@@ -57,6 +57,17 @@
       "lyrics_sha256": "cbb084e2849c09bf39653d744f0594d0d0e25471b3ec4203d5f04e364135956e",
       "inst_sha256": "db86e8ca18775a386abd3d0502ca467d8ca7d6e6d3fcc8cdeebe280e8d8b3106",
       "size_bytes": 5078714,
+      "folder_id": ""
+    },
+    {
+      "id": "hira_174f4382dc",
+      "title": "Mahaiza mitandrina!",
+      "artist": "Elatry ny voromahery",
+      "lyrics_file": "songs\/hira_174f4382dc.txt",
+      "inst_file": "instrumentals\/hira_174f4382dc_inst.mp3",
+      "lyrics_sha256": "da3a0f6218c70b1e0b2f91916530e12785db5077496fabd5f9a1223bd5b787df",
+      "inst_sha256": "9f38ad24ac93f5488189f3fa1297ae03de9fa1bec1d67e64be2a9cc68f8000c7",
+      "size_bytes": 13355066,
       "folder_id": ""
     }
   ]
