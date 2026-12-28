@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "content_version": 19,
-  "updated_at": "2026-12-28T16:45:10Z",
+  "content_version": 20,
+  "updated_at": "2026-12-28T16:47:06Z",
   "folders": [],
   "songs": [
     {
@@ -189,6 +189,17 @@
       "lyrics_sha256": "6c7d36f5e3a7cb96d66db48c97b237da824fd122359858286b9e8baf6eae0184",
       "inst_sha256": "9a648100b87ba7c3cb2d0bd2a4b2c8ab3b91c445687fb826e44d9ea1627c0393",
       "size_bytes": 4521124,
+      "folder_id": ""
+    },
+    {
+      "id": "hira_982f669dae",
+      "title": "Fifankatiavana",
+      "artist": "Elatry ny voromahery",
+      "lyrics_file": "songs\/hira_982f669dae.txt",
+      "inst_file": "instrumentals\/hira_982f669dae_inst.mp3",
+      "lyrics_sha256": "2ce59d221b21f4d89c8f5c2f3699b7cfd495f632fedb93d469ae164b38b71b08",
+      "inst_sha256": "12b42c12f9ab73e4c5ded83917917d4f020e1e3d642dd344dd2b7784cafa6138",
+      "size_bytes": 9992563,
       "folder_id": ""
     }
   ]
