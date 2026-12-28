@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "content_version": 18,
-  "updated_at": "2026-12-28T16:42:07Z",
+  "content_version": 19,
+  "updated_at": "2026-12-28T16:45:10Z",
   "folders": [],
   "songs": [
     {
@@ -178,6 +178,17 @@
       "lyrics_sha256": "db81f4e283781d4ce4e2e3d1bf22e25dea94d26b3047ddf197cbd9294a196915",
       "inst_sha256": "23968c5aac5ea7dae2ce170fd429b8451519fba92f83c7989677618459221bd2",
       "size_bytes": 4582408,
+      "folder_id": ""
+    },
+    {
+      "id": "hira_c4fbf4baf9",
+      "title": "Tsara ny Tompo",
+      "artist": "Elatry ny voromahery",
+      "lyrics_file": "songs\/hira_c4fbf4baf9.txt",
+      "inst_file": "instrumentals\/hira_c4fbf4baf9_inst.mp3",
+      "lyrics_sha256": "6c7d36f5e3a7cb96d66db48c97b237da824fd122359858286b9e8baf6eae0184",
+      "inst_sha256": "9a648100b87ba7c3cb2d0bd2a4b2c8ab3b91c445687fb826e44d9ea1627c0393",
+      "size_bytes": 4521124,
       "folder_id": ""
     }
   ]
