@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "content_version": 16,
-  "updated_at": "2026-12-28T16:39:15Z",
+  "content_version": 17,
+  "updated_at": "2026-12-28T16:41:05Z",
   "folders": [],
   "songs": [
     {
@@ -156,6 +156,17 @@
       "lyrics_sha256": "d953d6896bde09e2493f1121f11045b9f1b3fa84340de81fc6440c811d398fb1",
       "inst_sha256": "f637dda40e458fd1e0a09117089f153688cb5fa12d47444b66b3c72e3c15369a",
       "size_bytes": 5669657,
+      "folder_id": ""
+    },
+    {
+      "id": "hira_15b6845839",
+      "title": "Any no fanantenako",
+      "artist": "Elatry ny voromahery",
+      "lyrics_file": "songs\/hira_15b6845839.txt",
+      "inst_file": "instrumentals\/hira_15b6845839_inst.mp3",
+      "lyrics_sha256": "677bc2fd6d510fde61166f919bec42f63b114aa524d820be6dbea53a88ab6b80",
+      "inst_sha256": "0a57970713e9239b9573ed2f05be777e7f152acd6c3574a8c77a38ac4d77f497",
+      "size_bytes": 5704731,
       "folder_id": ""
     }
   ]
