@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "content_version": 17,
-  "updated_at": "2026-12-28T16:41:05Z",
+  "content_version": 18,
+  "updated_at": "2026-12-28T16:42:07Z",
   "folders": [],
   "songs": [
     {
@@ -167,6 +167,17 @@
       "lyrics_sha256": "677bc2fd6d510fde61166f919bec42f63b114aa524d820be6dbea53a88ab6b80",
       "inst_sha256": "0a57970713e9239b9573ed2f05be777e7f152acd6c3574a8c77a38ac4d77f497",
       "size_bytes": 5704731,
+      "folder_id": ""
+    },
+    {
+      "id": "hira_a4e1769847",
+      "title": "Fiadanan'ny Tompo",
+      "artist": "Elatry ny voromahery",
+      "lyrics_file": "songs\/hira_a4e1769847.txt",
+      "inst_file": "instrumentals\/hira_a4e1769847_inst.mp3",
+      "lyrics_sha256": "db81f4e283781d4ce4e2e3d1bf22e25dea94d26b3047ddf197cbd9294a196915",
+      "inst_sha256": "23968c5aac5ea7dae2ce170fd429b8451519fba92f83c7989677618459221bd2",
+      "size_bytes": 4582408,
       "folder_id": ""
     }
   ]
