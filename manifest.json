@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "content_version": 15,
-  "updated_at": "2026-12-27T18:31:35Z",
+  "content_version": 16,
+  "updated_at": "2026-12-28T16:39:15Z",
   "folders": [],
   "songs": [
     {
@@ -145,6 +145,17 @@
       "lyrics_sha256": "9b841568da87abc0544ac7edd338ca181247783629f08f76c2b8520b6c0b9ba7",
       "inst_sha256": "49dce49f7fe1811b0b042bf53d2687f8e754ba64d1a77b93634d606c1be56299",
       "size_bytes": 7859909,
+      "folder_id": ""
+    },
+    {
+      "id": "hira_2f103d21fc",
+      "title": "Antsoy Jesosy",
+      "artist": "Elatry ny voromahery",
+      "lyrics_file": "songs\/hira_2f103d21fc.txt",
+      "inst_file": "instrumentals\/hira_2f103d21fc_inst.mp3",
+      "lyrics_sha256": "d953d6896bde09e2493f1121f11045b9f1b3fa84340de81fc6440c811d398fb1",
+      "inst_sha256": "f637dda40e458fd1e0a09117089f153688cb5fa12d47444b66b3c72e3c15369a",
+      "size_bytes": 5669657,
       "folder_id": ""
     }
   ]
