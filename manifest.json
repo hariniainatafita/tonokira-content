@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "content_version": 21,
-  "updated_at": "2026-12-29T10:23:03Z",
+  "content_version": 22,
+  "updated_at": "2026-12-29T10:24:43Z",
   "folders": [],
   "songs": [
     {
@@ -211,6 +211,17 @@
       "lyrics_sha256": "1bfcb726944a7f9bedc800b05bfa7f3762912ccfb68b25badd7854e5f50f8317",
       "inst_sha256": "63fb8e0613f4d6a39d062fedbb06d5c94fba655163d9e55de4c8621f29cd9dd5",
       "size_bytes": 7339180,
+      "folder_id": ""
+    },
+    {
+      "id": "hira_dd012a9d4c",
+      "title": "Elatry ny Voromahery",
+      "artist": "Elatry ny voromahery",
+      "lyrics_file": "songs\/hira_dd012a9d4c.txt",
+      "inst_file": "instrumentals\/hira_dd012a9d4c_inst.mp3",
+      "lyrics_sha256": "ec22004a06472195606248bbd30785f4169bc4b693e58ca39f5aca335706614f",
+      "inst_sha256": "31f8b5706049a66108553d138fa18b64451054784521c6311cb83004417d4d94",
+      "size_bytes": 6638570,
       "folder_id": ""
     }
   ]
