@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "content_version": 27,
-  "updated_at": "2026-12-29T10:40:18Z",
+  "content_version": 28,
+  "updated_at": "2026-12-29T10:47:28Z",
   "folders": [],
   "songs": [
     {
@@ -277,6 +277,17 @@
       "lyrics_sha256": "03b48258528d115471c00863bd88e585982a40982b18b722fb68ae9d9234bf6e",
       "inst_sha256": "c30f211b083715900804c01f0f3fd26e3ac3fbeb95e719beeb3b7201b89a1b5b",
       "size_bytes": 8012286,
+      "folder_id": ""
+    },
+    {
+      "id": "hira_9ab4a46241",
+      "title": "Izay vao mandihy",
+      "artist": "Elatry ny voromahery",
+      "lyrics_file": "songs\/hira_9ab4a46241.txt",
+      "inst_file": "instrumentals\/hira_9ab4a46241_inst.mp3",
+      "lyrics_sha256": "2b4c3f0607dc49fbd43bf6ce477bbac40e5826ca0ed4d1dfe970b878f0f71d84",
+      "inst_sha256": "010c37f6ab1815cc82271ef188cfbfc634f5804f1494d5c50d4abda1ec21a1cb",
+      "size_bytes": 6725847,
       "folder_id": ""
     }
   ]
