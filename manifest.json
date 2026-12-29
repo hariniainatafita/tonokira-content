@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "content_version": 24,
-  "updated_at": "2026-12-29T10:29:58Z",
+  "content_version": 25,
+  "updated_at": "2026-12-29T10:34:59Z",
   "folders": [],
   "songs": [
     {
@@ -244,6 +244,17 @@
       "lyrics_sha256": "007fd64879b7ef3d981af327c56e6d0ba9b6ec7a8faa86cc3544568affe06189",
       "inst_sha256": "ccb7314b65b3178153b2c4e356fe6d22463e8d017402740ff2e29c2dd4016cba",
       "size_bytes": 5163284,
+      "folder_id": ""
+    },
+    {
+      "id": "hira_6fb354fc23",
+      "title": "Io fiadanana io",
+      "artist": "Elatry ny voromahery",
+      "lyrics_file": "songs\/hira_6fb354fc23.txt",
+      "inst_file": "instrumentals\/hira_6fb354fc23_inst.mp3",
+      "lyrics_sha256": "8e22068ab8b730dd1fdd5fd0fca29d5a2d1ff115875937b7440a42e29f751849",
+      "inst_sha256": "61c4dfdc923786ca21ba5851a5e1b6be7e5b369ec7b58440f2fee8cbd8989b97",
+      "size_bytes": 7128981,
       "folder_id": ""
     }
   ]
