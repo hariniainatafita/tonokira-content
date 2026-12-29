@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "content_version": 25,
-  "updated_at": "2026-12-29T10:34:59Z",
+  "content_version": 26,
+  "updated_at": "2026-12-29T10:38:20Z",
   "folders": [],
   "songs": [
     {
@@ -255,6 +255,17 @@
       "lyrics_sha256": "8e22068ab8b730dd1fdd5fd0fca29d5a2d1ff115875937b7440a42e29f751849",
       "inst_sha256": "61c4dfdc923786ca21ba5851a5e1b6be7e5b369ec7b58440f2fee8cbd8989b97",
       "size_bytes": 7128981,
+      "folder_id": ""
+    },
+    {
+      "id": "hira_ff27e3512c",
+      "title": "Iza ary no tsy mahalala?",
+      "artist": "Elatry ny voromahery",
+      "lyrics_file": "songs\/hira_ff27e3512c.txt",
+      "inst_file": "instrumentals\/hira_ff27e3512c_inst.mp3",
+      "lyrics_sha256": "4720a562c2b5835d9109ded6ac92af5ad2629fa36b37223fe450da968a73900a",
+      "inst_sha256": "70d7c9d946e486d835c88cc9c19062557bd7ba0fb799e7d517a2583318c52897",
+      "size_bytes": 8909456,
       "folder_id": ""
     }
   ]
