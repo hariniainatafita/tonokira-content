@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "content_version": 20,
-  "updated_at": "2026-12-28T16:47:06Z",
+  "content_version": 21,
+  "updated_at": "2026-12-29T10:23:03Z",
   "folders": [],
   "songs": [
     {
@@ -200,6 +200,17 @@
       "lyrics_sha256": "2ce59d221b21f4d89c8f5c2f3699b7cfd495f632fedb93d469ae164b38b71b08",
       "inst_sha256": "12b42c12f9ab73e4c5ded83917917d4f020e1e3d642dd344dd2b7784cafa6138",
       "size_bytes": 9992563,
+      "folder_id": ""
+    },
+    {
+      "id": "hira_a0e4a4611c",
+      "title": "hoany an-danitra amin'izay",
+      "artist": "Elatry ny voromahery",
+      "lyrics_file": "songs\/hira_a0e4a4611c.txt",
+      "inst_file": "instrumentals\/hira_a0e4a4611c_inst.mp3",
+      "lyrics_sha256": "1bfcb726944a7f9bedc800b05bfa7f3762912ccfb68b25badd7854e5f50f8317",
+      "inst_sha256": "63fb8e0613f4d6a39d062fedbb06d5c94fba655163d9e55de4c8621f29cd9dd5",
+      "size_bytes": 7339180,
       "folder_id": ""
     }
   ]
