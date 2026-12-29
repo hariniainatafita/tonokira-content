@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "content_version": 26,
-  "updated_at": "2026-12-29T10:38:20Z",
+  "content_version": 27,
+  "updated_at": "2026-12-29T10:40:18Z",
   "folders": [],
   "songs": [
     {
@@ -266,6 +266,17 @@
       "lyrics_sha256": "4720a562c2b5835d9109ded6ac92af5ad2629fa36b37223fe450da968a73900a",
       "inst_sha256": "70d7c9d946e486d835c88cc9c19062557bd7ba0fb799e7d517a2583318c52897",
       "size_bytes": 8909456,
+      "folder_id": ""
+    },
+    {
+      "id": "hira_708fe82bf1",
+      "title": "Tantara tsara",
+      "artist": "Elatry ny voromahery",
+      "lyrics_file": "songs\/hira_708fe82bf1.txt",
+      "inst_file": "instrumentals\/hira_708fe82bf1_inst.mp3",
+      "lyrics_sha256": "03b48258528d115471c00863bd88e585982a40982b18b722fb68ae9d9234bf6e",
+      "inst_sha256": "c30f211b083715900804c01f0f3fd26e3ac3fbeb95e719beeb3b7201b89a1b5b",
+      "size_bytes": 8012286,
       "folder_id": ""
     }
   ]
