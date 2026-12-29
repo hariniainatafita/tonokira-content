@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "content_version": 23,
-  "updated_at": "2026-12-29T10:27:46Z",
+  "content_version": 24,
+  "updated_at": "2026-12-29T10:29:58Z",
   "folders": [],
   "songs": [
     {
@@ -233,6 +233,17 @@
       "lyrics_sha256": "dfad90696dd9911994b619f336ac429e49b886cd0c6f1bc676599242d9bf4a67",
       "inst_sha256": "d01232a1e962b6f76dd1fbde254620606f8199491416829a82232cf340ecfe75",
       "size_bytes": 4584238,
+      "folder_id": ""
+    },
+    {
+      "id": "hira_36e8ec1efa",
+      "title": "efa maika ny Hody aho",
+      "artist": "Elatry ny voromahery",
+      "lyrics_file": "songs\/hira_36e8ec1efa.txt",
+      "inst_file": "instrumentals\/hira_36e8ec1efa_inst.mp3",
+      "lyrics_sha256": "007fd64879b7ef3d981af327c56e6d0ba9b6ec7a8faa86cc3544568affe06189",
+      "inst_sha256": "ccb7314b65b3178153b2c4e356fe6d22463e8d017402740ff2e29c2dd4016cba",
+      "size_bytes": 5163284,
       "folder_id": ""
     }
   ]
