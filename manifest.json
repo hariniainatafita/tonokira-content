@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "content_version": 30,
-  "updated_at": "2026-12-29T10:50:09Z",
+  "content_version": 31,
+  "updated_at": "2026-12-31T06:58:23Z",
   "folders": [],
   "songs": [
     {
@@ -288,6 +288,17 @@
       "lyrics_sha256": "4455dfa67d80d81913ebf01616f13b6e9414d56d1995506ab8a45bceefb7da45",
       "inst_sha256": "b2afc585f56dafb888166ade1bd097428a190d45d17e1fce7357a1c86b6e3871",
       "size_bytes": 5460889,
+      "folder_id": ""
+    },
+    {
+      "id": "hira_80632a2fc3",
+      "title": "Fiainam-baovao",
+      "artist": "Elatry ny voromahery",
+      "lyrics_file": "songs\/hira_80632a2fc3.txt",
+      "inst_file": "instrumentals\/hira_80632a2fc3_inst.mp3",
+      "lyrics_sha256": "eb8bcfa59ab883ee3a087080d7650ae5c98ee36ef45178f709c6094bffb4fd1f",
+      "inst_sha256": "22023dfeb7b3c6d8db1ad41b6384dd45bff38fed93f8874a5dba3d07063523f3",
+      "size_bytes": 9066901,
       "folder_id": ""
     }
   ]
