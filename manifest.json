@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "content_version": 31,
-  "updated_at": "2026-12-31T06:58:23Z",
+  "content_version": 32,
+  "updated_at": "2026-12-31T07:00:31Z",
   "folders": [],
   "songs": [
     {
@@ -299,6 +299,17 @@
       "lyrics_sha256": "eb8bcfa59ab883ee3a087080d7650ae5c98ee36ef45178f709c6094bffb4fd1f",
       "inst_sha256": "22023dfeb7b3c6d8db1ad41b6384dd45bff38fed93f8874a5dba3d07063523f3",
       "size_bytes": 9066901,
+      "folder_id": ""
+    },
+    {
+      "id": "hira_f819f842f4",
+      "title": "Noely mihobia!",
+      "artist": "Elatry ny voromahery",
+      "lyrics_file": "songs\/hira_f819f842f4.txt",
+      "inst_file": "instrumentals\/hira_f819f842f4_inst.mp3",
+      "lyrics_sha256": "c15774b9e25bf0c638c1a33be54bfe4ba5e4ce837b23c398a4d88b450d1ba43d",
+      "inst_sha256": "8936f5fb476b05fc2bf57bdfb707e07c5f96f86163f2ce1823e2b3cfbb66ccca",
+      "size_bytes": 6522902,
       "folder_id": ""
     }
   ]
