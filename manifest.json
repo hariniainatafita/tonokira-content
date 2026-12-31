@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "content_version": 32,
-  "updated_at": "2026-12-31T07:00:31Z",
+  "content_version": 33,
+  "updated_at": "2026-12-31T07:02:18Z",
   "folders": [],
   "songs": [
     {
@@ -310,6 +310,17 @@
       "lyrics_sha256": "c15774b9e25bf0c638c1a33be54bfe4ba5e4ce837b23c398a4d88b450d1ba43d",
       "inst_sha256": "8936f5fb476b05fc2bf57bdfb707e07c5f96f86163f2ce1823e2b3cfbb66ccca",
       "size_bytes": 6522902,
+      "folder_id": ""
+    },
+    {
+      "id": "hira_1e86ba5d9a",
+      "title": "Mpihazakazaka!",
+      "artist": "Elatry ny voromahery",
+      "lyrics_file": "songs\/hira_1e86ba5d9a.txt",
+      "inst_file": "instrumentals\/hira_1e86ba5d9a_inst.mp3",
+      "lyrics_sha256": "8d6f3a3afe1be9d1b20f609566c2c83d507cb6646b479e1f8180e182d3eec668",
+      "inst_sha256": "1a87ac85630a82567d072148ee004618b82b20664615caa42c328fab4306147b",
+      "size_bytes": 6793425,
       "folder_id": ""
     }
   ]
